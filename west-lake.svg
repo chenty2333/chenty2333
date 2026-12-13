@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="194" viewBox="0 0 1200 194">
+  <title>West Lake, Hangzhou</title>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="194" rx="16"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#d5e5e2"/>
+      <stop offset="1" stop-color="#fff1d8"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#f5eedc"/>
+      <stop offset="1" stop-color="#a8ccc8"/>
+    </linearGradient>
+    <linearGradient id="ridge" x2="0" y2="1">
+      <stop stop-color="#4d8585"/>
+      <stop offset="1" stop-color="#aec9bd"/>
+    </linearGradient>
+    <g id="eaves" fill="#21515a">
+      <path d="M-17 0Q-8 0 0-6Q8 0 17 0L13 2H-13Z"/>
+      <path d="M-10 2H10V9H-10Z"/>
+      <path stroke="#e3be84" stroke-width="1.35" d="M-6 3v3m6-3v3m6-3v3"/>
+    </g>
+    <g id="tower">
+      <path stroke="#21515a" stroke-width="1.6" d="M0-9V4"/>
+      <use xlink:href="#eaves" transform="scale(.76)"/>
+      <use xlink:href="#eaves" transform="translate(0 8) scale(.84)"/>
+      <use xlink:href="#eaves" transform="translate(0 17) scale(.91)"/>
+      <use xlink:href="#eaves" transform="translate(0 26) scale(.98)"/>
+      <use xlink:href="#eaves" transform="translate(0 36) scale(1.06)"/>
+    </g>
+    <path id="bird" fill="none" stroke="#486866" stroke-linecap="round" stroke-width="1.7" d="M-8-2Q-4-3 0 1Q3-4 8-5"/>
+    <path id="shore" d="M0 74Q20 70 44 82T74 89Q99 90 119 81L129 82Q138 76 153 78Q172 67 190 76Q203 72 218 81L231 84Q246 92 267 92T304 102Q334 101 345 110L383 116L430 119H0Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1200v122H0z"/>
+    <circle fill="#ea8561" cx="797" cy="64" r="29"/>
+    <path fill="#fff3d9" opacity=".66" d="M648 66Q707 63 746 66L840 69H660ZM753 77L872 74L917 77Z"/>
+    <path fill="#bbd0c7" d="M0 58L58 37L84 48L117 50Q160 71 202 58L279 23Q302 15 319 28L345 41L367 45L412 68Q435 69 455 62L520 37L552 47L574 46Q609 54 622 65L660 74L716 74L758 93L869 81L953 50L1007 58L1091 16L1118 21L1144 34L1200 36V120H0Z"/>
+    <path fill="#94b7b1" d="M0 22Q45 28 82 49L106 53Q140 75 194 83L246 62L294 64L356 79L430 59Q465 54 498 71Q521 76 539 76L604 92L661 82L724 96Q777 102 806 95L898 69L927 73L966 65Q1001 60 1042 79L1122 58L1200 46V120H0Z"/>
+    <path fill="url(#ridge)" d="M0 38L62 62L124 68L177 87L258 77Q302 80 345 91L416 79L471 86L512 99Q564 93 614 107L674 112L737 108L786 109Q852 87 907 90L987 79L1061 63L1110 66L1200 28V121H0Z"/>
+    <g fill="#f3edd6" opacity=".56">
+      <path d="M262 96Q373 90 432 95L617 102H501Z"/>
+      <path d="M666 105L859 98L965 101Z"/>
+      <path d="M40 64L108 65L156 67L90 68Z"/>
+    </g>
+    <path fill="url(#lake)" d="M0 112H1200V194H0Z"/>
+    <use xlink:href="#shore" transform="translate(0 182) scale(1 -.52)" fill="#529592" opacity=".33"/>
+    <use xlink:href="#tower" x="180" y="34"/>
+    <use xlink:href="#shore" fill="#245760"/>
+    <path fill="#3e7678" d="M1200 73Q1141 71 1112 91Q1085 87 1059 100L1010 106L956 107L889 114H1200Z"/>
+    <path fill="#32656b" d="M862 128Q905 123 927 112Q956 98 985 103Q1005 106 1031 118L1070 124V128H1000A29 19 0 0 0 942 128Z"/>
+    <path fill="none" stroke="#32656b" stroke-width="1.8" d="M894 118Q956 88 992 100L1041 118M907 111v8m16-15v8m16-13v7m17-11v8m18-8v8m19-6v9m18-3v9m17-3v9"/>
+    <path fill="#184954" d="M811 130L870 126Q886 120 907 123L934 130ZM998 128Q1037 120 1068 120L1101 113L1117 111Q1139 100 1152 103L1177 98L1200 90V131H998Z"/>
+    <path fill="#458182" opacity=".28" d="M998 132H1200V170L1168 161L1133 152L1114 151L1077 143L1040 141ZM846 132L935 131L908 137Z"/>
+    <path stroke="#fff6df" stroke-width="2" stroke-linecap="round" d="M112 128h105m-51 6h110m-276 7h94m140-20h158m-50 7h73m-120 20h78m687-14h81m-100 6h52m8 6h88M680 165h29M832 145h47"/>
+    <path stroke="#f0af79" stroke-width="2.6" stroke-linecap="round" d="M776 118h41m-36 5h21m-7 5h28m-51 5h32m-30 8h15m10-1h10m-18 11h14m-23 10h9"/>
+    <use xlink:href="#bird" x="410" y="40"/>
+    <use xlink:href="#bird" transform="translate(432 30) scale(.7)"/>
+    <use xlink:href="#bird" transform="translate(447 44) scale(.6)"/>
+    <g transform="translate(590 146)" fill="#17434c">
+      <path d="M-48-5Q-28-1 0-2L40-5L34 1L-34 2Z"/>
+      <path d="M-15-2V-8Q-10-19 8-13L15-3ZM-20-2L-27-12L-27-14L-23-14L-17-2Z"/>
+      <circle cx="-26" cy="-16" r="2.7"/>
+      <path stroke="#17434c" stroke-width="1.4" d="M-24-10L-52 4"/>
+      <path stroke="#d1b482" stroke-width="1.1" d="M-11-5L-11-10M-6-4v-9M0-4v-10M6-4v-8"/>
+    </g>
+    <path fill="none" stroke="#548b8a" stroke-linecap="round" stroke-width="1.6" d="M502 151h90m6 0h11m-50 4h65m-42 5h19M37 160h106m-66 13h161m-80 8h44m721-35h67m-31 6h44m42 17h113m-72 8h40M530 121h65m-40 6h72"/>
+  </g>
+</svg>
