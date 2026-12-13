@@ -1,5 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="194" viewBox="0 0 1200 194">
   <title>West Lake, Hangzhou</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .boat { animation: drift 18s ease-in-out -7s infinite alternate; }
+      .hull { animation: bob 3.8s ease-in-out infinite alternate; }
+      .flock { animation: flight 32s linear -11s infinite; }
+      .wing { animation: glide 2.6s ease-in-out infinite; }
+      .second { animation-delay: -1s; }
+      .third { animation-delay: -1.6s; }
+      .glint { animation: shimmer 2.9s ease-in-out infinite alternate; }
+      .echo { animation-delay: -2.9s; }
+    }
+    @keyframes drift {
+      from { transform: translateX(-65px); }
+      to { transform: translateX(85px); }
+    }
+    @keyframes bob {
+      from { transform: translateY(-1px) rotate(-0.8deg); }
+      to { transform: translateY(1px) rotate(0.8deg); }
+    }
+    @keyframes flight {
+      0% { transform: translate(-155px, -12px); opacity: 0; }
+      12% { opacity: 1; }
+      40% { transform: translate(20px, -4px); }
+      68% { transform: translate(145px, 6px); }
+      88% { opacity: 1; }
+      100% { transform: translate(285px, -12px); opacity: 0; }
+    }
+    @keyframes glide {
+      0%, 40%, 100% { transform: scaleY(1); }
+      16% { transform: scaleY(-0.35); }
+    }
+    @keyframes shimmer {
+      from { opacity: .52; transform: translateX(-3px); }
+      to { opacity: 1; transform: translateX(3px); }
+    }
+  </style>
   <defs>
     <clipPath id="frame"><rect width="1200" height="194" rx="16"/></clipPath>
     <linearGradient id="sky" x2="0" y2="1">
@@ -52,17 +88,27 @@
     <path fill="#184954" d="M811 130L870 126Q886 120 907 123L934 130ZM998 128Q1037 120 1068 120L1101 113L1117 111Q1139 100 1152 103L1177 98L1200 90V131H998Z"/>
     <path fill="#458182" opacity=".28" d="M998 132H1200V170L1168 161L1133 152L1114 151L1077 143L1040 141ZM846 132L935 131L908 137Z"/>
     <path stroke="#fff6df" stroke-width="2" stroke-linecap="round" d="M112 128h105m-51 6h110m-276 7h94m140-20h158m-50 7h73m-120 20h78m687-14h81m-100 6h52m8 6h88M680 165h29M832 145h47"/>
-    <path stroke="#f0af79" stroke-width="2.6" stroke-linecap="round" d="M776 118h41m-36 5h21m-7 5h28m-51 5h32m-30 8h15m10-1h10m-18 11h14m-23 10h9"/>
-    <use xlink:href="#bird" x="410" y="40"/>
-    <use xlink:href="#bird" transform="translate(432 30) scale(.7)"/>
-    <use xlink:href="#bird" transform="translate(447 44) scale(.6)"/>
-    <g transform="translate(590 146)" fill="#17434c">
-      <path d="M-48-5Q-28-1 0-2L40-5L34 1L-34 2Z"/>
-      <path d="M-15-2V-8Q-10-19 8-13L15-3ZM-20-2L-27-12L-27-14L-23-14L-17-2Z"/>
-      <circle cx="-26" cy="-16" r="2.7"/>
-      <path stroke="#17434c" stroke-width="1.4" d="M-24-10L-52 4"/>
-      <path stroke="#d1b482" stroke-width="1.1" d="M-11-5L-11-10M-6-4v-9M0-4v-10M6-4v-8"/>
+    <g stroke="#f0af79" stroke-width="2.6" stroke-linecap="round">
+      <path class="glint" d="M776 118h41M795 128h28M774 141h15M791 151h14"/>
+      <path class="glint echo" d="M781 123h21M772 133h32M799 140h10M782 161h9"/>
     </g>
-    <path fill="none" stroke="#548b8a" stroke-linecap="round" stroke-width="1.6" d="M502 151h90m6 0h11m-50 4h65m-42 5h19M37 160h106m-66 13h161m-80 8h44m721-35h67m-31 6h44m42 17h113m-72 8h40M530 121h65m-40 6h72"/>
+    <g class="flock">
+      <g transform="translate(410 40)"><use class="wing" xlink:href="#bird"/></g>
+      <g transform="translate(432 30) scale(.7)"><use class="wing second" xlink:href="#bird"/></g>
+      <g transform="translate(447 44) scale(.6)"><use class="wing third" xlink:href="#bird"/></g>
+    </g>
+    <g transform="translate(590 146)" fill="#17434c">
+      <g class="boat">
+        <g class="hull">
+          <path d="M-48-5Q-28-1 0-2L40-5L34 1L-34 2Z"/>
+          <path d="M-15-2V-8Q-10-19 8-13L15-3ZM-20-2L-27-12L-27-14L-23-14L-17-2Z"/>
+          <circle cx="-26" cy="-16" r="2.7"/>
+          <path stroke="#17434c" stroke-width="1.4" d="M-24-10L-52 4"/>
+          <path stroke="#d1b482" stroke-width="1.1" d="M-11-5L-11-10M-6-4v-9M0-4v-10M6-4v-8"/>
+        </g>
+        <path fill="none" stroke="#548b8a" stroke-linecap="round" stroke-width="1.6" d="M-88 5H2m6 0h11M-31 9h65M-8 14h19"/>
+      </g>
+    </g>
+    <path fill="none" stroke="#548b8a" stroke-linecap="round" stroke-width="1.6" d="M37 160h106m-66 13h161m-80 8h44m721-35h67m-31 6h44m42 17h113m-72 8h40M530 121h65m-40 6h72"/>
   </g>
 </svg>
